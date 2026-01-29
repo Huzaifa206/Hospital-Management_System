@@ -69,16 +69,6 @@ This project relies heavily on **Object-Oriented Programming** principles to ens
 4.  **Run the Application**
     * Run `LoginForm.java` to start the application.
 
-## 📸 Screenshots
-
-| Login Screen | Doctor Dashboard |
-|:---:|:---:|
-| ![Login Screen](screenshots/login.png) | ![Doctor Dashboard](screenshots/doctor_dashboard.png) |
-
-| Patient Dashboard | Prescription Form |
-|:---:|:---:|
-| ![Patient Dashboard](screenshots/patient_dashboard.png) | ![Prescription Form](screenshots/prescription.png) |
-
 ## 👥 Team
 
 * **Huzaifa Ahmed Siddiqui** (Enrollment: 02-136242-045)
